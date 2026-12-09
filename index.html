@@ -4,17 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Lisandro Bregant — Talleres · Biografía</title>
-  <meta name="description" content="Lisandro Bregant. Taller del mes: Narrativas para llegar a la generación Z. Biografía.">
-  <!-- Vista previa al compartir el link (WhatsApp, X, LinkedIn): la placa cuadrada del taller del mes. Se cambia con cada taller. -->
+  <meta name="description" content="Lisandro Bregant. Taller del mes: Narrativa para hablar en público. Sábado 19 de diciembre. Biografía.">
   <link rel="canonical" href="https://lisandrobregant.com/">
   <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <!-- Vista previa al compartir el link (WhatsApp, X, LinkedIn): la placa cuadrada del taller del mes. Se cambia con cada taller. -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://lisandrobregant.com/">
   <meta property="og:title" content="Lisandro Bregant — Talleres · Biografía">
-  <meta property="og:description" content="Lisandro Bregant. Taller del mes: Narrativas para llegar a la generación Z. Biografía.">
-  <meta property="og:image" content="https://lisandrobregant.com/assets/img/og-taller-generacion-z.jpg">
+  <meta property="og:description" content="Lisandro Bregant. Taller del mes: Narrativa para hablar en público. Sábado 19 de diciembre. Biografía.">
+  <meta property="og:image" content="https://lisandrobregant.com/assets/img/og-taller-hablar-en-publico.jpg">
   <meta property="og:image:width" content="1080">
   <meta property="og:image:height" content="1080">
   <meta property="og:locale" content="es_AR">
@@ -203,6 +203,28 @@
     footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; }
     footer a { color: var(--texto-2); text-decoration: none; }
 
+    /* ---- diciembre 2026: caras sin foto, early bird, oratoria, becas ---- */
+    .cara .sin-foto { aspect-ratio: 4 / 5; background: #CDCEC9; display: flex; align-items: center; justify-content: center; font-size: 13px; color: var(--gris); }
+    .early { display: none; background: var(--tinta); color: var(--papel); padding: 16px 20px; margin: 0 0 22px; grid-template-columns: 1fr; gap: 4px 20px; align-items: center; }
+    body.eb .early { display: grid; }
+    @media (min-width: 700px) { .early { grid-template-columns: auto 1fr; padding: 18px 24px; } }
+    .early .marca { font-family: var(--marker); font-size: 30px; line-height: 1; color: var(--lima); text-transform: uppercase; white-space: nowrap; }
+    .early p { margin: 0; font-size: 16px; line-height: 1.45; }
+    .early b { font-weight: 600; color: var(--blanco); }
+    .precio .antes { display: none; font-size: 15px; color: var(--gris); }
+    body.eb .precio .antes { display: inline; }
+    .seccion-titulo + .early { margin-top: 18px; }
+    @media (min-width: 820px) { .planes.uno { grid-template-columns: minmax(0, 560px); } }
+    .nota-nov { margin: 18px 0 0; font-size: 15px; color: var(--texto-2); }
+    .oratoria .caja { background: var(--tarjeta); border: 1px solid var(--linea); border-left: 8px solid var(--lima); padding: 24px 20px 22px; display: grid; gap: 18px; }
+    @media (min-width: 900px) { .oratoria .caja { padding: 34px 36px; grid-template-columns: 5fr 7fr; gap: 40px; align-items: start; } }
+    .oratoria h2 { font-family: var(--fuente-titular); font-size: clamp(34px, 6vw, 60px); line-height: .95; margin: 0; text-transform: uppercase; color: var(--tinta); }
+    .oratoria p { margin: 0 0 12px; font-size: 17px; line-height: 1.6; color: var(--texto-2); max-width: 56ch; }
+    .oratoria p:last-child { margin-bottom: 0; }
+    .oratoria p b { color: var(--tinta); font-weight: 600; }
+    .caja-org h3 { font-family: var(--serif); font-weight: 600; font-size: 16px; margin: 10px 0 0; padding-top: 12px; border-top: 1px solid var(--linea); }
+    .caja-org ol { margin: 0; padding-left: 1.2em; color: var(--texto-2); font-size: 15.5px; line-height: 1.55; display: grid; gap: 6px; }
+    .caja-org ol li::marker { font-weight: 600; color: var(--tinta); }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
   </style>
 </head>
@@ -223,27 +245,42 @@
     <div class="wrap">
       <div class="grilla">
         <div class="texto">
-          <span class="etiqueta">Taller del mes · noviembre 2026</span>
-          <h1 class="titulo">Narrativas para llegar a&nbsp;la <span class="sub">generación Z<svg viewBox="0 0 400 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 15 C 60 5, 130 21, 205 12 S 330 6, 396 15" stroke="#B9FF2E" stroke-width="8" fill="none" stroke-linecap="round"/></svg></span></h1>
-          <p class="bajada">En este taller práctico de comunicación contamos los resortes narrativos que usaron 5 figuras públicas para llegar a la generación Z, y por qué funcionaron:</p>
+          <span class="etiqueta">Taller del mes · diciembre 2026</span>
+          <h1 class="titulo">Narrativa para hablar en <span class="sub">público<svg viewBox="0 0 400 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 15 C 60 5, 130 21, 205 12 S 330 6, 396 15" stroke="#B9FF2E" stroke-width="8" fill="none" stroke-linecap="round"/></svg></span></h1>
+          <p class="bajada">En este taller práctico de comunicación contamos los resortes narrativos que usan 5 figuras públicas cuando hablan frente a otros, y por qué funcionan:</p>
           <ul class="bajada-lista">
-            <li>Comunicar entre pares, como Davoo Xeneize.</li>
-            <li>Convertir en fans y vender, como Franco Colapinto con Mercado Libre.</li>
-            <li>Tocar el corazón y movilizar, como Don Bosco, Ana Elisa y Talarico.</li>
+            <li>Ordenar una idea difícil para que se entienda, como Elon Musk.</li>
+            <li>Decir lo incómodo y que igual te escuchen, como Ricky Gervais y Greta Thunberg.</li>
+            <li>Sostener un dato con una historia propia, como Ngozi Okonjo-Iweala.</li>
+            <li>Hablar en imágenes que se recuerdan, como Jesús.</li>
           </ul>
-          <p class="bajada">Y lo transformamos en ejercicios para que lo lleves como herramienta a tus equipos, tus proyectos y tus clientes.</p>
-          <p class="fecha"><b>Sábado 21 de noviembre</b> · por Google Meet<br><b>9 a 11 h</b> 🇦🇷 🇺🇾 🇵🇾 🇨🇱<br>6 a 8 h 🇲🇽<br>7 a 9 h 🇨🇴 🇵🇪<br>13 a 15 h 🇪🇸</p>
+          <p class="bajada">Y lo transformamos en ejercicios para que lo lleves a tu próxima presentación, reunión o discurso.</p>
+          <p class="fecha"><b>Sábado 19 de diciembre</b> · por Google Meet<br><b>9 a 11 h</b> 🇦🇷 🇺🇾 🇵🇾 🇨🇱<br>6 a 8 h 🇲🇽<br>7 a 9 h 🇨🇴 🇵🇪<br>13 a 15 h 🇪🇸</p>
           <div class="cta-hero">
             <a class="btn btn-lima" href="#opciones">Sumarme al taller</a>
-            <span class="nota">Encuentro único USD 49 · doble USD 89</span>
+            <span class="nota" data-eb="Early bird hasta el lunes 7: USD 42">USD 49</span>
           </div>
         </div>
         <div class="caras" aria-label="Los casos del taller">
-          <div class="cara l-a"><img src="/assets/img/caras/ana-elisa.jpg" alt="Ana Elisa" width="480" height="600" loading="eager"><p class="nombre">Ana Elisa <span class="pais">(BRA)</span></p></div>
-          <div class="cara l-b"><img src="/assets/img/caras/talarico.jpg" alt="Talarico" width="480" height="600" loading="eager"><p class="nombre">Talarico <span class="pais">(USA)</span></p></div>
-          <div class="cara l-c"><img src="/assets/img/caras/don-bosco.jpg" alt="Don Bosco" width="480" height="600" loading="eager"><p class="nombre">Don Bosco <span class="pais">(ITA)</span></p></div>
-          <div class="cara l-d"><img src="/assets/img/caras/franco-colapinto.jpg" alt="Franco Colapinto" width="480" height="600" loading="eager"><p class="nombre">Franco Colapinto <span class="pais">(ARG)</span></p></div>
-          <div class="cara l-e"><img src="/assets/img/caras/davoo-xeneize.jpg" alt="Davoo Xeneize" width="480" height="600" loading="eager"><p class="nombre">Davoo Xeneize <span class="pais">(ARG)</span></p></div>
+          <div class="cara l-a"><img src="/assets/img/caras/elon-musk.jpg" alt="Elon Musk" width="480" height="600" loading="eager"><p class="nombre">Elon Musk <span class="pais">(USA)</span></p></div>
+          <div class="cara l-b"><img src="/assets/img/caras/ricky-gervais.jpg" alt="Ricky Gervais" width="480" height="600" loading="eager"><p class="nombre">Ricky Gervais <span class="pais">(GBR)</span></p></div>
+          <div class="cara l-c"><img src="/assets/img/caras/jesus.jpg" alt="Jesús" width="480" height="600" loading="eager"><p class="nombre">Jesús <span class="pais">(Belén)</span></p></div>
+          <div class="cara l-d"><img src="/assets/img/caras/okonjo-iweala.jpg" alt="Ngozi Okonjo-Iweala" width="480" height="600" loading="eager"><p class="nombre">Ngozi Okonjo-Iweala <span class="pais">(NGA)</span></p></div>
+          <div class="cara l-e"><img src="/assets/img/caras/greta-thunberg.jpg" alt="Greta Thunberg" width="480" height="600" loading="eager"><p class="nombre">Greta Thunberg <span class="pais">(SWE)</span></p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ORATORIA (dic-2026) ===== -->
+  <section class="bloque oratoria" id="oratoria">
+    <div class="wrap">
+      <div class="caja">
+        <h2>¿Y la oratoria?</h2>
+        <div>
+          <p>La oratoria trabaja cómo sonás: la voz, las pausas, el cuerpo. Este taller trabaja lo que va antes: <b>qué decís, a quién y en qué orden.</b></p>
+          <p>Elon Musk se traba, repite palabras y él mismo se definió como un mal orador. Aun así, cuando presentó una batería en 2015, un periodista de The Verge la llamó la mejor presentación de tecnología que había visto. No mejoró la voz: ordenó la historia.</p>
+          <p>En el taller la oratoria tiene su momento al final, cuando ya está armado qué vas a decir.</p>
         </div>
       </div>
     </div>
@@ -252,14 +289,17 @@
   <!-- ===== OPCIONES ===== -->
   <section class="bloque" id="opciones">
     <div class="wrap">
-      <h2 class="seccion-titulo">Dos formas de entrar</h2>
-      <p class="seccion-bajada">El mismo taller en vivo. El doble suma una segunda reunión y un mes de asistente.</p>
-      <div class="planes">
+      <h2 class="seccion-titulo">Sumate al taller</h2>
+      <div class="early" role="note">
+        <span class="marca">Early bird</span>
+        <p><b>Hasta el lunes 7 de diciembre:</b> el taller sale USD 42. Desde el martes 8, USD 49.</p>
+      </div>
+      <div class="planes uno">
         <div class="plan unico">
           <div class="plan-cab"><h3 class="plan-nombre">Encuentro único</h3></div>
-          <div class="precio"><span class="num">49</span><span class="usd">USD</span></div>
+          <div class="precio"><span class="num" data-eb="42">49</span><span class="usd">USD</span><span class="antes">antes <s>USD 49</s></span></div>
           <ul class="plan-lista">
-            <li>El taller en vivo, 1 h 30</li>
+            <li>El taller en vivo, 2 horas</li>
             <li>Acceso a la grabación por 24 horas</li>
             <li>Archivo MD con el contenido del taller, para alimentar tu IA</li>
           </ul>
@@ -271,23 +311,8 @@
             <p class="pago-nota">Pagás, mandás el comprobante por <a data-link="wa_comprobante" href="#" target="_blank" rel="noopener">WhatsApp</a> o a <a href="mailto:lisandro@narraglobal.com">lisandro@narraglobal.com</a>, y te llega el link del encuentro.</p>
           </div>
         </div>
-        <div class="plan doble">
-          <div class="plan-cab"><h3 class="plan-nombre">Encuentro doble</h3><span class="etiqueta plan-tag">Incluye consulta y asistente</span></div>
-          <div class="precio"><span class="num">89</span><span class="usd">USD</span></div>
-          <ul class="plan-lista">
-            <li class="mas">Todo lo del encuentro único, más:</li>
-            <li>Tu caso, trabajado en vivo con Lisandro<small>En el consultorio del sábado 28 de noviembre (9 a 10.30 h, Argentina) llevás lo que tenés que decir y lo trabajamos en grupo. Aprendés con tu caso y con el de los demás.</small></li>
-            <li>Un mes para practicar por WhatsApp<small>Durante 30 días, el asistente de IA de narraglobal te ayuda a preparar cada conversación antes de tenerla, con el método del taller y el feedback personalizado del encuentro consultorio.</small></li>
-          </ul>
-          <div class="pago">
-            <div class="pago-botones">
-              <a class="btn btn-tinta" data-link="mp_doble" href="#" target="_blank" rel="noopener">Mercado Pago<small>en pesos argentinos</small></a>
-              <a class="btn" data-link="pp_doble" href="#" target="_blank" rel="noopener">PayPal<small>en dólares</small></a>
-            </div>
-            <p class="pago-nota">Pagás, mandás el comprobante por <a data-link="wa_comprobante" href="#" target="_blank" rel="noopener">WhatsApp</a> o a <a href="mailto:lisandro@narraglobal.com">lisandro@narraglobal.com</a>, y te llega el link de los encuentros.</p>
-          </div>
-        </div>
       </div>
+      <p class="nota-nov">¿Hiciste el taller de noviembre? Tenés 20 % de beneficio en este: <a class="enlace" data-link="wa_noviembre" href="#" target="_blank" rel="noopener">escribime y te paso tu link</a>.</p>
     </div>
   </section>
 
@@ -316,34 +341,13 @@
           <span class="etiqueta">Becas</span>
           <h2>¿Querés participar pero no podés económicamente?</h2>
           <p>Consultá becas del 50 y 100 %.</p>
+          <h3>Cómo se pide</h3>
+          <ol>
+            <li>Escribís por WhatsApp hasta el miércoles 16 de diciembre y contás tres cosas: a qué te dedicás, qué tenés que decir en público en los próximos meses y si pedís el 50 o el 100 %.</li>
+            <li>Te respondo personalmente en 48 horas. No se piden comprobantes.</li>
+            <li>Hay 5 becas por taller: 2 del 100 % y 3 del 50 %. La beca cubre el taller completo.</li>
+          </ol>
           <a class="btn btn-tinta" data-link="wa_becas" href="#" target="_blank" rel="noopener">Consultar becas</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== SUMÁ LA CONSULTA (solo #consulta) ===== -->
-  <section class="bloque upsell" id="consulta">
-    <div class="wrap">
-      <div class="caja">
-        <div>
-          <span class="etiqueta">Para los que ya hicieron el taller</span>
-          <h2>Sumá la consulta</h2>
-          <p>Hiciste el encuentro único. Por 40 dólares más entrás al encuentro consultorio y tenés un mes de asistente afinado con lo que trabajaste.</p>
-        </div>
-        <div class="plan" style="border:0;padding:0;background:transparent">
-          <div class="precio"><span class="num">40</span><span class="usd">USD</span></div>
-          <ul class="plan-lista">
-            <li>Tu caso, trabajado en vivo con Lisandro<small>En el consultorio del sábado 28 de noviembre llevás lo que tenés que decir y lo trabajamos en grupo. Aprendés con tu caso y con el de los demás.<br>9 a 10.30 h 🇦🇷 🇺🇾 🇵🇾 🇨🇱<br>6 a 7.30 h 🇲🇽<br>7 a 8.30 h 🇨🇴 🇵🇪<br>13 a 14.30 h 🇪🇸</small></li>
-            <li>Un mes para practicar por WhatsApp<small>Durante 30 días, el asistente de IA de narraglobal te ayuda a preparar cada conversación antes de tenerla, con el método del taller y el feedback personalizado del encuentro consultorio.</small></li>
-          </ul>
-          <div class="pago">
-            <div class="pago-botones">
-              <a class="btn btn-tinta" data-link="mp_consulta" href="#" target="_blank" rel="noopener">Mercado Pago<small>en pesos argentinos</small></a>
-              <a class="btn" data-link="pp_consulta" href="#" target="_blank" rel="noopener">PayPal<small>en dólares</small></a>
-            </div>
-            <p class="pago-nota">Pagás y mandás el comprobante por <a data-link="wa_comprobante" href="#" target="_blank" rel="noopener">WhatsApp</a>. Te llega el link del consultorio y el alta del asistente.</p>
-          </div>
         </div>
       </div>
     </div>
@@ -352,7 +356,7 @@
   <!-- ===== LO QUE VIENE ===== -->
   <section class="viene" id="viene">
     <div class="wrap">
-      <a data-link="wa_aviso" href="#" target="_blank" rel="noopener"><span class="num">DIC</span><span class="que">Lo que viene: el taller de diciembre</span><span class="meta">Avisame cuando abra →</span></a>
+      <a data-link="wa_aviso" href="#" target="_blank" rel="noopener"><span class="num">ENE</span><span class="que">Lo que viene: el taller de enero</span><span class="meta">Avisame cuando abra →</span></a>
     </div>
   </section>
 
@@ -421,19 +425,41 @@
   </footer>
 
   <script>
-    /* LINKS — de pago, los que pasó Lisandro el 09-11 a las 11:51: Mercado Pago del único y del doble; PayPal el mismo para todos («el paypal es para ambos»), con el monto en dólares. Falta el Mercado Pago de la consulta: ese botón queda apagado. WhatsApp: 11 3073-1011 (verificado en la web de julio y en el contacto comercial). */
+    /* DICIEMBRE 2026 (propuesta del 03-12): early bird hasta el lunes 7-12 a las 24 h de Argentina (42 y 76 USD). PayPal toma el monto del link. Faltan los dos links de Mercado Pago del early bird (mp_unico_eb, mp_doble_eb): mientras estén vacíos, ese botón abre WhatsApp para pedir el link o los datos de transferencia. Pasada la fecha, la página vuelve sola a 49 y 89 con los links de siempre.
+       LINKS — de pago, los que pasó Lisandro el 09-11 a las 11:51: Mercado Pago del único y del doble; PayPal el mismo para todos («el paypal es para ambos»), con el monto en dólares. Falta el Mercado Pago de la consulta: ese botón queda apagado. WhatsApp: 11 3073-1011 (verificado en la web de julio y en el contacto comercial). */
     const WA = "https://wa.me/5491130731011?text=";
     const LINKS = {
-      mp_unico: "https://mpago.la/22DWEN6", pp_unico: "https://paypal.me/LISANDROBREGANT/49USD",
+      mp_unico: "", pp_unico: "https://paypal.me/LISANDROBREGANT/49USD", /* 08-12: el Mercado Pago de noviembre (mpago.la/22DWEN6) no anda; hasta que esté el nuevo, el botón abre WhatsApp */
       mp_doble: "https://mpago.la/2s7mMTw", pp_doble: "https://paypal.me/LISANDROBREGANT/89USD",
+      mp_unico_eb: "", pp_unico_eb: "https://paypal.me/LISANDROBREGANT/42USD",
+      mp_doble_eb: "", pp_doble_eb: "https://paypal.me/LISANDROBREGANT/76USD",
+      wa_eb_unico: WA + encodeURIComponent("[Web · Early bird] Hola Lisandro, quiero pagar el encuentro único (USD 42) por Mercado Pago o transferencia."),
+      wa_eb_doble: WA + encodeURIComponent("[Web · Early bird] Hola Lisandro, quiero pagar el encuentro doble (USD 76) por Mercado Pago o transferencia."),
+      wa_noviembre: WA + encodeURIComponent("[Web · Noviembre] Hola Lisandro, hice el taller de noviembre y quiero mi beneficio para el de diciembre."),
       mp_consulta: "", pp_consulta: "https://paypal.me/LISANDROBREGANT/40USD",
-      wa_comprobante:    WA + encodeURIComponent("Hola Lisandro, te mando el comprobante del taller «Narrativas para llegar a la generación Z»."),
+      wa_comprobante:    WA + encodeURIComponent("Hola Lisandro, te mando el comprobante del taller «Narrativa para hablar en público»."),
       wa_consulta:       WA + encodeURIComponent("Hola Lisandro, tengo una consulta sobre el taller del mes."),
-      wa_aviso:          WA + encodeURIComponent("Hola Lisandro, avisame cuando abra el taller de diciembre."),
+      wa_aviso:          WA + encodeURIComponent("Hola Lisandro, avisame cuando abra el taller de enero."),
       wa_organizaciones: WA + encodeURIComponent("[Web · Organizaciones] Hola, trabajo en una empresa y quiero conocer los beneficios para organizaciones"),
-      wa_becas:          WA + encodeURIComponent("[Web · Becas] Hola, estoy interesado en las becas del taller"),
+      wa_becas:          WA + encodeURIComponent("[Web · Becas] Hola, estoy interesado en las becas del taller.\nMe dedico a: \nTengo que hablar en público para: \nPido la beca del (50 o 100 %): "),
       wa_hacer_consulta: WA + encodeURIComponent("[Web · Consulta] Hola Lisandro, tengo una consulta sobre el taller del mes.")
     };
+    const EB_HASTA = new Date("2026-12-08T03:00:00Z"); /* lunes 7-12, 24 h de Argentina */
+    const EB = Date.now() < EB_HASTA.getTime();
+    document.body.classList.toggle('eb', EB);
+    if (EB) {
+      document.querySelectorAll('[data-eb]').forEach(e => { e.textContent = e.getAttribute('data-eb'); });
+      ['unico', 'doble'].forEach(p => {
+        LINKS['pp_' + p] = LINKS['pp_' + p + '_eb'];
+        if (LINKS['mp_' + p + '_eb']) LINKS['mp_' + p] = LINKS['mp_' + p + '_eb'];
+        else { LINKS['mp_' + p] = LINKS['wa_eb_' + p];
+          document.querySelectorAll('[data-link="mp_' + p + '"]').forEach(a => { a.innerHTML = 'Mercado Pago o transferencia<small>en pesos argentinos · te paso el link por WhatsApp</small>'; }); }
+      });
+    }
+    if (!LINKS.mp_unico) {
+      LINKS.mp_unico = WA + encodeURIComponent("[Web · Pesos] Hola Lisandro, quiero pagar el taller del sábado 19 en pesos, por Mercado Pago o transferencia.");
+      document.querySelectorAll('[data-link="mp_unico"]').forEach(a => { a.innerHTML = 'Mercado Pago o transferencia<small>en pesos argentinos · te paso el link por WhatsApp</small>'; });
+    }
     document.querySelectorAll('[data-link]').forEach(a => {
       const url = LINKS[a.getAttribute('data-link')];
       if (url) { a.href = url; a.removeAttribute('aria-disabled'); }
@@ -451,7 +477,7 @@
     /* #consulta muestra la caja de «Sumá la consulta» */
     function ruta() {
       const h = location.hash.slice(1);
-      document.getElementById('consulta').classList.toggle('visible', h === 'consulta');
+      const cons = document.getElementById('consulta'); if (cons) cons.classList.toggle('visible', h === 'consulta');
       const links = [...document.querySelectorAll('nav.principal a')];
       links.forEach(l => l.classList.toggle('activo', l.getAttribute('href') === '#' + (h || 'talleres')));
     }
