@@ -12,7 +12,6 @@ Para tener en cuenta
 - Los links de pago y de WhatsApp están en el objeto LINKS, al principio del <script> del final de index.html.
 - mp_unico está vacío: el Mercado Pago de noviembre (mpago.la/22DWEN6) no anda. Mientras siga vacío, el botón dice «Mercado Pago o transferencia» y abre WhatsApp. Cuando esté el link nuevo, se pega ahí y el botón vuelve a ser Mercado Pago.
 - El early bird (USD 42) terminó el lunes 7-12 a las 24 h de Argentina. El código sigue en el script pero ya no se activa: la página muestra USD 49.
-- Las fotos de Jesús y de Okonjo-Iweala (assets/img/caras/jesus.jpg y okonjo-iweala.jpg) son provisorias: están recortadas de la placa del taller y tienen poca resolución. Reemplazarlas por las originales de 480 x 600 con el mismo nombre.
 - La vista previa al compartir el link usa https://lisandrobregant.com/assets/img/og-taller-hablar-en-publico.jpg. Si el sitio queda en otro dominio, cambiar og:url y og:image en el <head>.
 
 Dónde vive (18-11-2026)
